@@ -70,10 +70,6 @@ Click the 🎙️ button and speak commands like:
 - Canvas API (HUD Animation)
 - Web Speech API (Voice Recognition & Speech Synthesis)
 
----
+📫 Contact Md.Atique Asif 📍 Dhaka, Bangladesh 📧 atiqueasif10@gmail.com 📱 +880 1307 946682
 
-## ⚙️ How to Run
-
-1. Download or clone the repository:
-   ```bash
-   git clone https://github.com/your-username/your-repo-name.git
+Connect: GitHub - https://github.com/AtiqueAsif LinkedIn - https://www.linkedin.com/in/atique-asif-77869a370/
